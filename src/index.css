@@ -1,0 +1,87 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* 👑 Royal soft aesthetic palette */
+  color-scheme: light dark;
+  color: #ffffff;
+  background-color: #f6e9ef; /* soft royal pink background */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #c2185b; /* royal pink */
+  text-decoration: inherit;
+}
+a:hover {
+  color: #e91e63;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* royal gradient bg */
+  background: linear-gradient(135deg, #f6e9ef, #fe93c0, #ea056c);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: #8e244d; /* elegant heading */
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid #e91e63;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+
+  /* royal button */
+  background: linear-gradient(135deg, #e91e63, #ff7aa2);
+  color: #ffffff;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  border-color: #c2185b;
+  background: linear-gradient(135deg, #c2185b, #ff5c8a);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto #e91e63;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #ffffff;
+    background-color: #fdeff5;
+  }
+
+  a {
+    color: #c2185b;
+  }
+
+  a:hover {
+    color: #e91e63;
+  }
+
+  button {
+    background: linear-gradient(135deg, #e91e63, #ff7aa2);
+    color: white;
+  }
+}
